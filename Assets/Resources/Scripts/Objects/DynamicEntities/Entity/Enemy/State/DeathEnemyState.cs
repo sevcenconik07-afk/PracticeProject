@@ -1,6 +1,6 @@
 using UnityEngine;
 
-public class DeathEnemyState : StateFacade
+public class DeathEnemyState : BaseState
 {
     private Animator animator;
 
@@ -8,7 +8,7 @@ public class DeathEnemyState : StateFacade
 
     private EnemyData _entityData;
 
-    public override void Init(ObjectDataFacade objectData, StateMod stateMod, GrandStateFacade parentState)
+    public override void Init(BaseObjectData objectData, StateMod stateMod, BaseGrandState parentState)
     {
         _entityData = (EnemyData)objectData;
 

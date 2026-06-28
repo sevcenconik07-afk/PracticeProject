@@ -2,7 +2,7 @@ using System;
 using UnityEngine;
 using R3;
 
-public class TakeMoneyVillageState : StateFacade
+public class TakeMoneyVillageState : BaseState
 {
     private float movSpeed;
 
@@ -22,7 +22,7 @@ public class TakeMoneyVillageState : StateFacade
 
     private VillagerData _entityData;
 
-    public override void Init(ObjectDataFacade objectData, StateMod stateMod, GrandStateFacade parentState)
+    public override void Init(BaseObjectData objectData, StateMod stateMod, BaseGrandState parentState)
     {
         _entityData = (VillagerData)objectData;
 

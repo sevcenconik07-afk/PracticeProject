@@ -1,11 +1,11 @@
 using TMPro;
 using UnityEngine;
 using R3;
-public class WalllBuilding : BuldingFacade
+public class WalllBuilding : BaseBulding
 {
     public override int buildId { get => buildingData.EntityId; }
     public override bool IsUpgrading { get => buildingData.IsUpgrading; }
-    public override ObjectDataFacade ObjectData { get => buildingData; }
+    public override BaseObjectData ObjectData { get => buildingData; }
     
     public bool IsBuilt { get => buildingData.IsBuilt; }
 

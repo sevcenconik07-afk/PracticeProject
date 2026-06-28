@@ -2,11 +2,11 @@ using R3;
 using TMPro;
 using UnityEngine;
 
-public class PalaceBuilding : BuldingFacade 
+public class PalaceBuilding : BaseBulding
 {
     public override int buildId { get => buildingData.EntityId; }
     public override bool IsUpgrading { get => buildingData.IsUpgrading; }
-    public override ObjectDataFacade ObjectData { get => buildingData; }
+    public override BaseObjectData ObjectData { get => buildingData; }
     private EntityStateMachine stateMachine => buildingData.StateMachine;
 
     [SerializeField] private int BuildingId;

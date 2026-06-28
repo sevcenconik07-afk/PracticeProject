@@ -2,7 +2,7 @@ using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 
-public abstract class StateFacade 
+public abstract class BaseState
 {
     public enum StateMod
     {
@@ -12,9 +12,9 @@ public abstract class StateFacade
 
     public StateMod currentStateMod { get; protected set; }
 
-    protected GrandStateFacade parentState;
+    protected BaseGrandState parentState;
 
-    public abstract void Init(ObjectDataFacade objectData,StateMod stateMod,GrandStateFacade parentState = null);
+    public abstract void Init(BaseObjectData objectData,StateMod stateMod,BaseGrandState parentState = null);
 
     public abstract void StartState();
     

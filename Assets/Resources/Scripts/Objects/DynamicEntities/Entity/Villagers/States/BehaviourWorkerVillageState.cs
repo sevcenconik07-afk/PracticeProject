@@ -3,7 +3,7 @@ using R3;
 using System;
 
 
-public class BehaviourWorkerVillageState : StateFacade
+public class BehaviourWorkerVillageState : BaseState
 {
     private IDisposable disposable;
 
@@ -11,7 +11,7 @@ public class BehaviourWorkerVillageState : StateFacade
 
     private VillagerData _entityData;
 
-    public override void Init(ObjectDataFacade objectData, StateMod stateMod, GrandStateFacade parentState)
+    public override void Init(BaseObjectData objectData, StateMod stateMod, BaseGrandState parentState)
     {
         _entityData = (VillagerData)objectData;
 

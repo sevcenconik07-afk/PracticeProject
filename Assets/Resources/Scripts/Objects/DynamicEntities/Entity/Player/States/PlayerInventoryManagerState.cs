@@ -4,7 +4,7 @@ using UnityEngine;
 using UnityEngine.InputSystem;
 
 
-public class PlayerInventoryManagerState : StateFacade
+public class PlayerInventoryManagerState : BaseState
 {
     private IBuildable buildable;
 
@@ -14,7 +14,7 @@ public class PlayerInventoryManagerState : StateFacade
 
     private Transform ThrowPoint;
 
-    public override void Init(ObjectDataFacade objectData, StateMod stateMod, GrandStateFacade parentState)
+    public override void Init(BaseObjectData objectData, StateMod stateMod, BaseGrandState parentState)
     {
         _entityData = (PlayerData)objectData;
 

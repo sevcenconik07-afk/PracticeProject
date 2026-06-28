@@ -2,9 +2,9 @@ using UnityEngine;
 using TMPro;
 
 
-public class Player : EntityFacade,IDamagable
+public class Player : BaseEntity,IDamagable
 {
-    public override ObjectDataFacade ObjectData { get => playerData;}
+    public override BaseObjectData ObjectData { get => playerData;}
 
     private EntityStateMachine stateMachine => playerData.StateMachine;
 

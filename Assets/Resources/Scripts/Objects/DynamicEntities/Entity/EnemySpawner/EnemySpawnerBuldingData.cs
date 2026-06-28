@@ -1,9 +1,9 @@
 using System.Collections.Generic;
 using UnityEngine;
 
-public class EnemySpawnerBuldingData : EntityDataFacade
+public class EnemySpawnerBuldingData : BaseEntityData
 {
-    public override ObjectSaveDataFacade ObjectSaveData { get => buildingSaveData; }
+    public override BaseObjectSaveData ObjectSaveData { get => buildingSaveData; }
 
     public Transform GameObjectTransform { get; private set; }
     public StateFacade deffaultState { get; private set; }

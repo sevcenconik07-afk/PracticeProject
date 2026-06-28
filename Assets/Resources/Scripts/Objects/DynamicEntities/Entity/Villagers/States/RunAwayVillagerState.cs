@@ -4,7 +4,7 @@ using UnityEngine;
 using R3;
 using System;
 
-public class RunAwayVillagerState : StateFacade
+public class RunAwayVillagerState : BaseState
 {
     private float runSpeed;
 
@@ -24,7 +24,7 @@ public class RunAwayVillagerState : StateFacade
 
     private GameObject gameObject;
 
-    public override void Init(ObjectDataFacade objectData, StateMod stateMod, GrandStateFacade parentState)
+    public override void Init(BaseObjectData objectData, StateMod stateMod, BaseGrandState parentState)
     {
         _entityData = (VillagerData)objectData;
 

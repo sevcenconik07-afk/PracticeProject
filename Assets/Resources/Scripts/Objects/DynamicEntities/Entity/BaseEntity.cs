@@ -2,12 +2,12 @@ using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 
-public abstract class EntityFacade : DynamicObjectFacade
+public abstract class BaseEntity : BaseDynamicObject
 {
     protected SaveAndLoad saveAndLoad { get; }
 
 
-    public EntityFacade()
+    public BaseEntity()
     {
         saveAndLoad = new SaveAndLoad();
     }

@@ -4,7 +4,7 @@ using System;
 
 public class Villager : EntityFacade,IDamagable,IHireable,IOrderable,ISpawnable
 {
-    public override ObjectDataFacade ObjectData { get => villagerData; }
+    public override BaseObjectData ObjectData { get => villagerData; }
     public int HirePrice => villagerData.HirePrice;
     private EntityStateMachine stateMachine => villagerData.StateMachine;
 

@@ -3,9 +3,9 @@ using UnityEngine;
 using R3;
 using ObservableCollections;
 
-public class PalaceBuildingData : BuildingDataFacade
+public class PalaceBuildingData : BaseBuildingData
 {
-    public override ObjectSaveDataFacade ObjectSaveData { get => buildingSaveData; }
+    public override BaseObjectSaveData ObjectSaveData { get => buildingSaveData; }
 
     public PalaceBuildingSaveData buildingSaveData { get; private set; }
     public List<JobOrder> jobOnTreatOrders { get; private set; }

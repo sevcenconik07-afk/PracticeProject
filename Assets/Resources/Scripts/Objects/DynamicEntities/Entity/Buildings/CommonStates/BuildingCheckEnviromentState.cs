@@ -1,6 +1,6 @@
 using UnityEngine;
 
-public class BuildingCheckEnviromentState : StateFacade
+public class BuildingCheckEnviromentState : BaseState
 {
     private float  EnviromentCheckRadius;
 
@@ -10,9 +10,9 @@ public class BuildingCheckEnviromentState : StateFacade
 
     private BuildingDataFacade _entityData;
 
-    public override void Init(ObjectDataFacade objectData, StateMod stateMod, GrandStateFacade parentState)
+    public override void Init(BaseObjectData objectData, StateMod stateMod, BaseGrandState parentState)
     {
-        _entityData = (BuildingDataFacade)objectData;
+        _entityData = (BaseBuildingData)objectData;
 
         this.parentState = parentState;
 

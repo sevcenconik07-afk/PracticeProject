@@ -1,7 +1,7 @@
 using UnityEngine;
 using R3;
 
-public class VillagerCheckEnviromentState : StateFacade
+public class VillagerCheckEnviromentState : BaseState
 {
     private float GroundCheckRadius, EnviromentCheckRadius, WorkCheckRadius, DangerCheckRadius;
 
@@ -13,7 +13,7 @@ public class VillagerCheckEnviromentState : StateFacade
 
     private Rigidbody2D rb;
 
-    public override void Init(ObjectDataFacade objectData, StateMod stateMod, GrandStateFacade parentState)
+    public override void Init(BaseObjectData objectData, StateMod stateMod, BaseGrandState parentState)
     {
         _entityData = (VillagerData)objectData;
 

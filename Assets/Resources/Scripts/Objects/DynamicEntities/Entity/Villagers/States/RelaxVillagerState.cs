@@ -3,7 +3,7 @@ using R3;
 using System;
 using System.Collections;
 
-public class RelaxVillagerState : StateFacade
+public class RelaxVillagerState : BaseState
 {
     private bool isWait;
 
@@ -28,7 +28,7 @@ public class RelaxVillagerState : StateFacade
     private VillagerData _entityData;
 
 
-    public override void Init(ObjectDataFacade objectData, StateMod stateMod, GrandStateFacade parentState)
+    public override void Init(BaseObjectData objectData, StateMod stateMod, BaseGrandState parentState)
     {
         _entityData = (VillagerData)objectData;
 

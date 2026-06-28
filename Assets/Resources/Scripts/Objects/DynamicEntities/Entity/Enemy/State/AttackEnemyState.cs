@@ -1,12 +1,12 @@
 using UnityEngine;
 
-public class AttackEnemyState : StateFacade
+public class AttackEnemyState : BaseState
 {
     private IStateChangable stateChangable;
 
     private EnemyData _entityData;
 
-    public override void Init(ObjectDataFacade objectData, StateMod stateMod, GrandStateFacade parentState)
+    public override void Init(BaseObjectData objectData, StateMod stateMod, BaseGrandState parentState)
     {
         _entityData = (EnemyData)objectData;
 

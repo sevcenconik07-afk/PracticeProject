@@ -4,7 +4,7 @@ using R3;
 using ObservableCollections;
 using TMPro;
 
-public abstract class BuildingDataFacade : EntityDataFacade
+public abstract class BaseBuildingData : BaseEntityData
 {
     public List<BuildingsUpgradeInfo> UpgradeInfos { get; set; }
 

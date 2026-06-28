@@ -2,7 +2,7 @@ using UnityEngine;
 using R3;
 using System;
 
-public class WorkVillagerState : StateFacade
+public class WorkVillagerState : BaseState
 {
     private bool isBuild;
 
@@ -24,7 +24,7 @@ public class WorkVillagerState : StateFacade
 
     private VillagerData _entityData;
 
-    public override void Init(ObjectDataFacade objectData, StateMod stateMod, GrandStateFacade parentState)
+    public override void Init(BaseObjectData objectData, StateMod stateMod, BaseGrandState parentState)
     {
         _entityData = (VillagerData)objectData;
 

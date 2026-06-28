@@ -1,6 +1,6 @@
 using UnityEngine;
 
-public class EnemySaveData : EntitySaveDataFacade
+public class EnemySaveData : BaseEntitySaveData
 {
     public override string TypeId { get => typeId; }
 

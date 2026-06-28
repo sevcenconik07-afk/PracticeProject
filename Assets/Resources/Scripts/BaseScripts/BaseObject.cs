@@ -2,11 +2,11 @@ using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 
-public abstract class ObjectFacade : MonoBehaviour
+public abstract class BaseObject : MonoBehaviour
 {
    
 
-    public virtual  ObjectDataFacade ObjectData { get;}
+    public virtual  BaseObjectData ObjectData { get;}
 
     public abstract void ObjectInitialize();
     

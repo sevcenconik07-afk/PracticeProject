@@ -1,7 +1,7 @@
 using R3;
 using UnityEngine;
 
-public class EnemyData : EntityDataFacade
+public class EnemyData : BaseEntityData
 {
     public enum EnemyAnimTags
     {
@@ -11,7 +11,7 @@ public class EnemyData : EntityDataFacade
     }
 
 
-    public override ObjectSaveDataFacade ObjectSaveData { get => EnemySaveData; }
+    public override BaseObjectSaveData ObjectSaveData { get => EnemySaveData; }
 
     public Transform GameObjectTransform { get; private set; }
 

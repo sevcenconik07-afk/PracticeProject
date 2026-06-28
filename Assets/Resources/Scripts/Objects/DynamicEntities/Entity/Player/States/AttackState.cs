@@ -2,7 +2,7 @@ using UnityEditor.Build.Reporting;
 using UnityEngine;
 using UnityEngine.InputSystem;
 
-public class AttackState : StateFacade
+public class AttackState : BaseState
 {
     private bool isAttack;
 
@@ -16,7 +16,7 @@ public class AttackState : StateFacade
 
     private Animator animator;
 
-    public override void Init(ObjectDataFacade objectData, StateMod stateMod, GrandStateFacade parentState)
+    public override void Init(BaseObjectData objectData, StateMod stateMod, BaseGrandState parentState)
     {
         _entityData = (PlayerData)objectData;
 

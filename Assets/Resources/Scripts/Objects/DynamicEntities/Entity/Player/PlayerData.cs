@@ -5,7 +5,7 @@ using UnityEngine;
 using TMPro;
 
 
-public class PlayerData : EntityDataFacade
+public class PlayerData : BaseEntityData
 {
 
     public enum PlayerAnimTags
@@ -16,7 +16,7 @@ public class PlayerData : EntityDataFacade
     }
 
 
-    public override ObjectSaveDataFacade ObjectSaveData { get => PlayerSaveData;}
+    public override BaseObjectSaveData ObjectSaveData { get => PlayerSaveData;}
 
     public List<string> coinsLinks { get; private set; }
 

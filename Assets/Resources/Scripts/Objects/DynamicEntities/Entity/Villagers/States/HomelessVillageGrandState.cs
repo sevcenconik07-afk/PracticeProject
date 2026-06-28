@@ -1,16 +1,16 @@
 using System.Collections.Generic;
 using UnityEngine;
 
-public class HomelessVillageGrandState : GrandStateFacade
+public class HomelessVillageGrandState : BaseGrandState
 {
     private VillagerData ObjectData;
 
-    public override void Init(ObjectDataFacade ObjectData, StateMod stateMod, GrandStateFacade parentState)
+    public override void Init(BaseObjectData ObjectData, StateMod stateMod, BaseGrandState parentState)
     {
 
         this.ObjectData = (VillagerData)ObjectData;
 
-        rootStates = new List<StateFacade>()
+        rootStates = new List<BaseState>()
         {
             new VillagerCheckEnviromentState(),new BehaviourHomelessVilagerState()
         };
@@ -29,7 +29,7 @@ public class HomelessVillageGrandState : GrandStateFacade
 
         currentState?.Init(ObjectData, StateMod.UsualStateMod, parentState: this);
     }
-    public override void Init(ObjectDataFacade ObjectData, StateMod stateMod, StateFacade startState, GrandStateFacade parentState)
+    public override void Init(BaseObjectData ObjectData, StateMod stateMod, BaseState startState, BaseGrandState parentState)
     {
         this.startState = startState;
                 

@@ -2,7 +2,7 @@ using R3;
 using System;
 using UnityEngine;
 
-public class BuildBuldingState : StateFacade
+public class BuildBuldingState : BaseState
 {
     private float TimePassed;
 
@@ -18,9 +18,9 @@ public class BuildBuldingState : StateFacade
 
     private BuildingDataFacade _entityData;
 
-    public override void Init(ObjectDataFacade objectData, StateMod stateMod, GrandStateFacade parentState)
+    public override void Init(BaseObjectData objectData, StateMod stateMod, BaseGrandState parentState)
     {
-        _entityData = (BuildingDataFacade)objectData;
+        _entityData = (BaseBuildingData)objectData;
 
         this.parentState = parentState;
 

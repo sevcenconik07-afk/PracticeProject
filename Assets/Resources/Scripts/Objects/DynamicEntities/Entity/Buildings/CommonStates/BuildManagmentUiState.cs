@@ -1,12 +1,12 @@
 using UnityEngine;
 
-public class BuildManagmentUiState : StateFacade
+public class BuildManagmentUiState : BaseState
 {
     private bool isShowPriceUi;
 
-    private BuildingDataFacade _entityData;
+    private BaseBuildingData _entityData;
 
-    public override void Init(ObjectDataFacade objectData, StateMod stateMod, GrandStateFacade parentState)
+    public override void Init(BaseObjectData objectData, StateMod stateMod, BaseGrandState parentState)
     {
         _entityData = (BuildingDataFacade)objectData;
 

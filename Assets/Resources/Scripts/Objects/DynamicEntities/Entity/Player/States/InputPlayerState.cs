@@ -3,7 +3,7 @@ using System.Linq;
 using UnityEngine;
 using UnityEngine.InputSystem;
 
-public class InputPlayerState : StateFacade
+public class InputPlayerState : BaseState
 {
     private IStateChangable stateChangable;
 
@@ -11,7 +11,7 @@ public class InputPlayerState : StateFacade
 
     private InputAction movAction,runInputAction,attackInputAction;
 
-    public override void Init(ObjectDataFacade objectData, StateMod stateMod,GrandStateFacade parentState )
+    public override void Init(BaseObjectData objectData, StateMod stateMod,BaseGrandState parentState )
     {
         _entityData = (PlayerData)objectData;
 

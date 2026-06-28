@@ -1,9 +1,9 @@
 using System;
 using UnityEngine;
 
-public class Enemy : EntityFacade,IDamagable
+public class Enemy : BaseEntity,IDamagable
 {
-    public override ObjectDataFacade ObjectData { get => enemyData; }
+    public override BaseObjectData ObjectData { get => enemyData; }
     private EntityStateMachine stateMachine => enemyData.StateMachine;
 
     [SerializeField] private int EnemyId;

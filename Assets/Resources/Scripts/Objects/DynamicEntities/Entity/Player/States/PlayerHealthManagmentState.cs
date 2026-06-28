@@ -2,7 +2,7 @@ using System;
 using UnityEngine;
 using R3;
 
-public class PlayerHealthManagmentState : StateFacade
+public class PlayerHealthManagmentState : BaseState
 {
     private float health,gotDamage;
 
@@ -16,7 +16,7 @@ public class PlayerHealthManagmentState : StateFacade
 
     private PlayerData _entityData;
 
-    public override void Init(ObjectDataFacade objectData, StateMod stateMod, GrandStateFacade parentState)
+    public override void Init(BaseObjectData objectData, StateMod stateMod, BaseGrandState parentState)
     {
         _entityData = (PlayerData)objectData;
 

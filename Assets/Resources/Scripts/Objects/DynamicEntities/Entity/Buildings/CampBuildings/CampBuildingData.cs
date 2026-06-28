@@ -1,7 +1,7 @@
 using System.Collections.Generic;
 using UnityEngine;
 
-public class CampBuildingData : BuildingDataFacade
+public class CampBuildingData : BaseBuildingData
 {
     public override ObjectSaveDataFacade ObjectSaveData { get => buildingSaveData; }
 

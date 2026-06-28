@@ -1,6 +1,6 @@
 using UnityEngine;
 
-public class VillagerSaveData : EntitySaveDataFacade
+public class VillagerSaveData : BaseEntitySaveData
 {
     public override string TypeId { get => typeId; }
 

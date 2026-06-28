@@ -2,9 +2,9 @@ using System.Collections.Generic;
 using TMPro;
 using UnityEngine;
 
-public class EnemySpawnerBulding : EntityFacade
+public class EnemySpawnerBulding : BaseEntity
 {
-    public override ObjectDataFacade ObjectData { get => buildingData; }
+    public override BaseObjectData ObjectData { get => buildingData; }
     
     private EntityStateMachine stateMachine => buildingData.StateMachine;
 

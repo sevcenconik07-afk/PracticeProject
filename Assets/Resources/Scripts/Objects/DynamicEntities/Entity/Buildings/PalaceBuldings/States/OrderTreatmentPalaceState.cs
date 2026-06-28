@@ -5,7 +5,7 @@ using R3;
 using UnityEngine;
 using System.Collections.Generic;
 
-public class OrderTreatmentPalaceState : StateFacade 
+public class OrderTreatmentPalaceState : BaseState
 {
     private List<IDisposable> disposables;
 

@@ -1,7 +1,7 @@
 using UnityEditor.Experimental.GraphView;
 using UnityEngine;
 
-public class ChasePlayerEnemyState : StateFacade
+public class ChasePlayerEnemyState : BaseState
 {
     private float runSpeed;
 
@@ -25,7 +25,7 @@ public class ChasePlayerEnemyState : StateFacade
 
     private GameObject gameObject;
 
-    public override void Init(ObjectDataFacade objectData, StateMod stateMod, GrandStateFacade parentState)
+    public override void Init(BaseObjectData objectData, StateMod stateMod, BaseGrandState parentState)
     {
         _entityData = (EnemyData)objectData;
 

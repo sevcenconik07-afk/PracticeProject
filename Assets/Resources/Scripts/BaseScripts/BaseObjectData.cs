@@ -6,10 +6,10 @@ using UnityEngine;
 
 
 
-public abstract class ObjectDataFacade 
+public abstract class BaseObjectData
 {
 
-    public abstract ObjectSaveDataFacade ObjectSaveData { get;}  
+    public abstract BaseObjectSaveData ObjectSaveData { get;}  
     
     public int EntityId => ObjectSaveData.ObjectId;
     public string TypeId => ObjectSaveData.TypeId;

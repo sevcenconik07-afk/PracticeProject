@@ -4,7 +4,7 @@ using UnityEngine;
 using System;
 
 [Serializable]
-public abstract class ObjectSaveDataFacade 
+public abstract class BaseObjectSaveData
 {
     public int ObjectId { get; set; }
 

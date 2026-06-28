@@ -3,7 +3,7 @@ using R3;
 using System;
 
 
-public class HealthManagmentState : StateFacade
+public class HealthManagmentState : BaseState
 {
     private float health,gotDamage;
 
@@ -17,7 +17,7 @@ public class HealthManagmentState : StateFacade
 
     private VillagerData _entityData;
 
-    public override void Init(ObjectDataFacade objectData, StateMod stateMod, GrandStateFacade parentState)
+    public override void Init(BaseObjectData objectData, StateMod stateMod, BaseGrandState parentState)
     {
         _entityData = (VillagerData)objectData;
 

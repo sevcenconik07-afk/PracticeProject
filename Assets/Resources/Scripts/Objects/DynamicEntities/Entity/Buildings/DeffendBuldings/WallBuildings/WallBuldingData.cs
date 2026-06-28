@@ -1,9 +1,9 @@
 using System.Collections.Generic;
 using UnityEngine;
 
-public class WallBuldingData : BuildingDataFacade
+public class WallBuldingData : BaseBuildingData
 {
-    public override ObjectSaveDataFacade ObjectSaveData { get => buildingSaveData; }
+    public override BaseObjectSaveData ObjectSaveData { get => buildingSaveData; }
 
     public WallBuldingSaveData buildingSaveData { get; private set; }
 

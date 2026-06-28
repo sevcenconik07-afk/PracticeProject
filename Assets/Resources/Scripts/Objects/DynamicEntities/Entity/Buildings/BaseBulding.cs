@@ -1,6 +1,6 @@
 using UnityEngine;
 
-public abstract class BuldingFacade : EntityFacade,IDamagable,IBuildable
+public abstract class BuldingFacade : BaseEntity,IDamagable,IBuildable
 {
     public abstract int buildId { get; } 
     public abstract bool IsUpgrading { get; }

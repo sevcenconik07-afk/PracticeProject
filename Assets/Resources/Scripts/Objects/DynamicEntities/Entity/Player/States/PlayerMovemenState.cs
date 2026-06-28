@@ -3,7 +3,7 @@ using UnityEngine;
 using UnityEngine.InputSystem;
 
 
-public class PlayerMovemenState : StateFacade
+public class PlayerMovemenState : BaseState
 {
     private float speed;
 
@@ -19,7 +19,7 @@ public class PlayerMovemenState : StateFacade
 
     private Animator animator;
 
-    public override void Init(ObjectDataFacade objectData, StateMod stateMod, GrandStateFacade parentState)
+    public override void Init(BaseObjectData objectData, StateMod stateMod, BaseGrandState parentState)
     {
         _entityData = (PlayerData)objectData;
 

@@ -1,16 +1,16 @@
 using System.Collections.Generic;
 using UnityEngine;
 
-public class EnemySpawnerBuldingGrandState : GrandStateFacade
+public class EnemySpawnerBuldingGrandState : BaseGrandState
 {
     private EnemySpawnerBuldingData ObjectData;
 
-    public override void Init(ObjectDataFacade ObjectData, StateMod stateMod, GrandStateFacade parentState)
+    public override void Init(BaseObjectData ObjectData, StateMod stateMod, BaseGrandState parentState)
     {
 
         this.ObjectData = (EnemySpawnerBuldingData)ObjectData;
 
-        rootStates = new List<StateFacade>();
+        rootStates = new List<BaseState>();
 
         deffaultState = new EnemySpawnEnemySpawnerBuldingState();
 

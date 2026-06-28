@@ -1,6 +1,6 @@
 using UnityEngine;
 
-public class WallBuldingSaveData : BuildingSaveDataFacade
+public class WallBuldingSaveData : BaseBuildingSaveData
 {
     public override string TypeId => typeId;
 

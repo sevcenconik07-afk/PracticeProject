@@ -1,6 +1,6 @@
 using UnityEngine;
 
-public class EnemySpawnerBuldingSaveData :EntitySaveDataFacade
+public class EnemySpawnerBuldingSaveData : BaseEntitySaveData
 {
     public override string TypeId => typeId;
 

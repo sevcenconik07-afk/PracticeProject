@@ -1,7 +1,7 @@
 using UnityEngine;
 using UnityEngine.InputSystem;
 
-public class PlayerCheckEnviromentState : StateFacade
+public class PlayerCheckEnviromentState : BaseState
 {
     private float GroundCheckRadius, EnviromentCheckRadius, AttackCheckRadius;
     
@@ -13,7 +13,7 @@ public class PlayerCheckEnviromentState : StateFacade
 
     private Rigidbody2D rb;
 
-    public override void Init(ObjectDataFacade objectData, StateMod stateMod, GrandStateFacade parentState)
+    public override void Init(BaseObjectData objectData, StateMod stateMod, BaseGrandState parentState)
     {
         _entityData = (PlayerData)objectData;
 

@@ -2,7 +2,7 @@ using UnityEngine;
 using System;
 
 [Serializable]
-public class PlayerSaveData : EntitySaveDataFacade
+public class PlayerSaveData : BaseEntitySaveData
 {
     public override string TypeId { get => typeId;}
 

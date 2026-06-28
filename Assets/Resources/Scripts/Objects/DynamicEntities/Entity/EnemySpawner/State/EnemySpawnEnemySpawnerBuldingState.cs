@@ -1,7 +1,7 @@
 using System.Collections;
 using UnityEngine;
 
-public class EnemySpawnEnemySpawnerBuldingState : StateFacade
+public class EnemySpawnEnemySpawnerBuldingState : BaseState
 {
     private int spawnLimit;
 
@@ -15,7 +15,7 @@ public class EnemySpawnEnemySpawnerBuldingState : StateFacade
 
     private EventBus eventBus;
 
-    public override void Init(ObjectDataFacade objectData, StateMod stateMod, GrandStateFacade parentState)
+    public override void Init(BaseObjectData objectData, StateMod stateMod, BaseGrandState parentState)
     {
         _entityData = (EnemySpawnerBuldingData)objectData;
 

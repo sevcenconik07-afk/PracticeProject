@@ -4,7 +4,7 @@ using R3;
 using ObservableCollections;
 
 
-public class VillagerData : EntityDataFacade
+public class VillagerData : BaseEntityData
 {
     public enum VillagerAnimTags
     {
@@ -13,7 +13,7 @@ public class VillagerData : EntityDataFacade
     }
 
 
-    public override ObjectSaveDataFacade ObjectSaveData { get => VillagerSaveData; }
+    public override BaseObjectSaveData ObjectSaveData { get => VillagerSaveData; }
 
     public ObservableList<string> coins { get; private set; }
 

@@ -3,7 +3,7 @@ using UnityEngine;
 using R3;
 using System.Collections;
 
-public class WaintingWorkHomelessVillageState : StateFacade
+public class WaintingWorkHomelessVillageState : BaseState
 {
     private bool isWait;
 
@@ -26,7 +26,7 @@ public class WaintingWorkHomelessVillageState : StateFacade
     private VillagerData _entityData;
 
 
-    public override void Init(ObjectDataFacade objectData, StateMod stateMod, GrandStateFacade parentState)
+    public override void Init(BaseObjectData objectData, StateMod stateMod, BaseGrandState parentState)
     {
         _entityData = (VillagerData)objectData;
 

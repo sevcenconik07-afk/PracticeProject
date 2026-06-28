@@ -2,7 +2,7 @@ using System.Collections.Generic;
 using TMPro;
 using UnityEngine;
 
-public class CampBuilding : BuldingFacade,ISpawner
+public class CampBuilding : BaseBulding,ISpawner
 {
     public override int buildId { get => buildingData.EntityId; }
     public override bool IsUpgrading { get => buildingData.IsUpgrading; }

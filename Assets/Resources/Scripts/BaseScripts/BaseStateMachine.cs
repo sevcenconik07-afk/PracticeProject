@@ -2,17 +2,17 @@ using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 
-public abstract class StateMachineFacade : IStateChangable
+public abstract class BaseStateMachine : IStateChangable
 {
-    public StateFacade DeffaultState { get => deffaultState; }
+    public BaseState DeffaultState { get => deffaultState; }
 
-    private ObjectDataFacade ObjectData;
+    private BaseObjectData ObjectData;
 
-    private StateFacade currentState;
+    private BaseState currentState;
 
-    private StateFacade deffaultState;
+    private BaseState deffaultState;
 
-    public virtual void Initialize(ObjectDataFacade ObjectData,StateFacade deffaultState,StateFacade startState = null)
+    public virtual void Initialize(BaseObjectData ObjectData,BaseState deffaultState,BaseState startState = null)
     {
         
         this.ObjectData = ObjectData;
@@ -22,7 +22,7 @@ public abstract class StateMachineFacade : IStateChangable
         if (startState != null) currentState = startState;
         else ToChangeToDeffaultState();
 
-        currentState?.Init(ObjectData,StateFacade.StateMod.UsualStateMod);
+        currentState?.Init(ObjectData,BaseState.StateMod.UsualStateMod);
     }
     
     public virtual void StartStateMachine()
@@ -48,7 +48,7 @@ public abstract class StateMachineFacade : IStateChangable
         if (deffaultState != null) currentState = deffaultState;
     }
 
-    public virtual void ToChangeCurrentState(StateFacade NewState,StateFacade.StateMod stateMod)
+    public virtual void ToChangeCurrentState(BaseState NewState,BaseState.StateMod stateMod)
     {
         if (currentState.ToString() != NewState.ToString()) 
         {
