@@ -24,11 +24,11 @@ public class PlayerMovemenState : BaseState
         _entityData = (PlayerData)objectData;
 
         this.parentState = parentState;
-
+        // Segment example2 begin
         rb = _entityData.container.Resolve<Rigidbody2D>();  
         animator = _entityData.container.Resolve<Animator>();
         eventsReciever = _entityData.container.Resolve<AnimationEventsReciever>();
-                
+        // Segment example2 end
         runInputAction = _entityData.inputActions.KeyBoard.Run;
 
         if (parentState != null) stateChangable = parentState;

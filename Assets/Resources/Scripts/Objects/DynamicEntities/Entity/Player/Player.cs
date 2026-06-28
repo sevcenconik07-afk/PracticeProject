@@ -24,7 +24,7 @@ public class Player : BaseEntity,IDamagable
         playerData = new PlayerData(PlayerId,gameObject);
 
         LoadObject();
-
+        // Segment example1 begin
         Animator animator = GetComponent<Animator>();
         playerData.container.RegisterInstance(animator);
 
@@ -33,7 +33,7 @@ public class Player : BaseEntity,IDamagable
 
         Rigidbody2D rb = GetComponent<Rigidbody2D>();
         playerData.container.RegisterInstance(rb);
-
+        // Segment example1 end
         playerData.baseSpeed = baseSpeed;
         playerData.runSpeed = runSpeed;
 
